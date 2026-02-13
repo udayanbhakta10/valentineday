@@ -97,7 +97,7 @@ function checkMatch() {
             card1.classList.add('matched');
             card2.classList.add('matched');
             matchedPairs++;
-            document.getElementById('matches').textContent = `${matchedPairs}/6`;
+            document.getElementById('matches').textContent = `${matchedPairs}/4`;
             
             flippedCards = [];
             canFlip = true;
@@ -156,3 +156,4 @@ function resetGame() {
 
 // Initialize game
 createCards();
+
